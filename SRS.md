@@ -1,5 +1,7 @@
 [SRS PDF](https://drive.google.com/drive/u/2/my-drive)
-[SLACK](https://app.slack.com/client/T027GTXR7LZ/C027GADGBM4)
+
+
+
 **Chapter 1**
 
 
