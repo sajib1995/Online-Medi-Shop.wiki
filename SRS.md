@@ -182,3 +182,6 @@ Error Handling:
 
 Safety Requirements:
 •	System use must not cause any harm to human users.
+
+
+[SLACK](https://app.slack.com/client/T027GTXR7LZ/C027GADGBM4)
