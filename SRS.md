@@ -100,7 +100,7 @@ Any sick people will be using this application for their emergency situation. If
 Operating environment for the Online Medi-shop help service is as listed below:
 •	Operating system: Any kind of OS which supports browsing
 •	Database: MongoDB.
-•	Platform: Python, Django Framework.
+•	Platform: Javascript, Django Framework.
 
 2.4 Constraints
 
