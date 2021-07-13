@@ -79,7 +79,7 @@ We are going to build a web based application that will provide very useful medi
 This web based application helps people to buy medical equipment and medicine staying at home by ordering from this application. This application is user friendly so anyone can use this application for their needed.
 In this application, there are four types of users. They are:
 •	Buyer
-•	Seller ‘
+•	Seller
 •	Admin
 •	Developer
 Buyer: Buyer has the full right to take any kind of decision. According to his decision admin and developer can update the system.
@@ -99,7 +99,7 @@ Any sick people will be using this application for their emergency situation. If
 
 Operating environment for the Online Medi-shop help service is as listed below:
 •	Operating system: Any kind of OS which supports browsing
-•	Database: MySQL.
+•	Database: MongoDB.
 •	Platform: Python, Django Framework.
 
 2.4 Constraints
