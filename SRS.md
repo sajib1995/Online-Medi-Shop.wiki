@@ -1,9 +1,9 @@
 [SRS PDF](https://drive.google.com/drive/u/2/my-drive)
 
 # Software Requirements Specification
-#
-For
-## Online Medi-Shop
+# For
+# Online Medi-Shop
+
 
 
 ## Prepared By
@@ -19,8 +19,11 @@ Radone Hossain - 1812912642
 Md. Hasibul Hasan - 1722351642 
 
 
+
 _North South University_
+
 _Software Engineering (CSE-327)_
+
 _12 July 2021_
 
 
