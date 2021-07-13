@@ -2,10 +2,10 @@
 
 
 
-**Chapter 1**
+## Chapter 1
 
 
-**Introduction**
+## Introduction
 
 Nowadays many of the people of the world are suffering from Covid-19. Since independence Bangladesh achieved much progress in the basic needs domain, but this virus can extract major services from the basic needs system. So, for this reason, we have to make a new system where anyone can find his/her needs during this pandemic situation.
 
@@ -69,9 +69,9 @@ Our website has a risk. Market prices fluctuate, as we all know. As a result, ma
 
 
 
-**Chapter 2**
+## Chapter 2
 
-**Overall Description**
+## Overall Description
 
 We are going to build a web based application that will provide very useful medical e-commerce services to the users who are basically buy medical equipment from this application. This project has some specific goals such as decreasing the suffering of common people and give them proper service. Here users can get all their basic needs services from our project. Users can search product, buy products which are their basic needs in this pandemic situation.
 
@@ -83,13 +83,13 @@ In this application, there are four types of users. They are:
 •	Admin
 •	Developer
 
-### Buyer: Buyer has the full right to take any kind of decision. According to his decision admin and developer can update the system.
+ **Buyer**: Buyer has the full right to take any kind of decision. According to his decision admin and developer can update the system.
 
-### Seller: The seller also has the full right to take any kind of decision as a buyer. According to his decision, admin and developer can update the system.
+**Seller**: The seller also has the full right to take any kind of decision as a buyer. According to his decision, admin and developer can update the system.
 
-### Admin: Admin has full access to the system which means admin is able to manage any activity with regard to the system. The admin can change any information stored in the database system. He can add, delete, edit, and update any information. He is the highest privileged user who can access to the system.
+**Admin**: Admin has full access to the system which means admin is able to manage any activity with regard to the system. The admin can change any information stored in the database system. He can add, delete, edit, and update any information. He is the highest privileged user who can access to the system.
 
-### Developer: Developer has the right to change or update any feature. He can also change the user interface and can introduce a new design for the system.
+**Developer**: Developer has the right to change or update any feature. He can also change the user interface and can introduce a new design for the system.
 In our system, we have some wanted user. They are:
 * User can be any sick people
 * User can be a Pharmacy shop
@@ -97,7 +97,7 @@ In our system, we have some wanted user. They are:
 
 ### 2.2 User Needs
 
-Any sick people will be using this application for their emergency situation. If they need medical equipment like oxygen tank, First Aid kit, Inhaler, Pulse oximeter etc and medicine they will find this services from using this software staying at home in this pandemic situation.
+Any sick people will be using this application for their emergency situation. If they need medical equipment like oxygen tank, First Aid kit, Inhaler, Pulse oximeter and medicine they will find this services from using this software staying at home in this pandemic situation.
 
 ### 2.3 Operating Environment 
 
@@ -123,34 +123,35 @@ Any sick people will be using this application for their emergency situation. If
 
 
 
-**Chapter 3**
+## Chapter 3
 
-**Requirements**
+## Requirements
 
 ### 3.1 Functional Requirements
 
 **1. as a user**
-### I want to search a medicine shop at my nearest places. In this covid situation, we can’t get outside our home. So, in this emergency situation, whenever we need medicine we can search the nearest medicine shop. 
+  **I want** to search a medicine shop at my nearest places. In this covid situation, we can’t get outside our home. So, in this emergency situation, whenever we need medicine we can search the nearest medicine shop. 
 
 **2. as a user**
-### I can search the medicine at any time. Whenever we need to search our desirable medicine we can do that.  
+  **I can** search the medicine at any time. Whenever we need to search our desirable medicine we can do that.  
 
 **3. as a user**
-### I can see the medicine price. Because when we buy a medicine we need to know the actual price of medicine. 
+  **I can** see the medicine price. Because when we buy a medicine we need to know the actual price of medicine. 
 
 **4. as a user**
-### I can buy medicine at our nearest medicine shop through online without any hesitation. At the same time I don’t have to maintain any queue for medicine. I can buy medicine at my own house to maintain safety.
+  **I can **buy medicine at our nearest medicine shop through online without any hesitation. At the same time I don’t have to maintain any queue for medicine. I can buy medicine at my own house to maintain safety.
 
 **5. as a user**
-### I can purchase medicine and pay my bill through online. Or if we don’t feel safe to online, we can select Cash on Delivery and get my desired medicine. 
+  **I can** purchase medicine and pay my bill through online. Or if we don’t feel safe to online, we can select Cash on Delivery and get my desired medicine. 
 **8. as a user**
-### I want to search similar medicine so that, I can get alternative medicine if prescribed one is not found.
+  **I want** to search similar medicine so that, I can get alternative medicine if prescribed one is not found.
 * User have to put the medicine generic name to search for similar medicine brands.
 * User can also search by medicine name.
 * User can view the medicine indication.
 * User can view the medicine price.
 
 **9. as a multi-vendor**
+
 Any medicine shopkeeper can use this platform to sell this medicine without any hesitation.
 * Vendor can see their medicine list that shown the website.
 * Vendor can see the buyer information.
@@ -158,10 +159,10 @@ Any medicine shopkeeper can use this platform to sell this medicine without any 
 * Vendor can create his own admin panel
 
 **10. as a user**
-### I can create my own profile for future purchasing. And I can also update my profile as I wish.
+  **I can** create my own profile for future purchasing. And I can also update my profile as I wish.
 
 **11. as a user**
-### I can see my order history.  
+  **I can** see my order history.  
 
 
 
@@ -169,26 +170,26 @@ Any medicine shopkeeper can use this platform to sell this medicine without any 
 
 
 
-**3.2 Non Functional Requirements**
+## 3.2 Non Functional Requirements
 
 ### Performance Requirements:
 
   * The system must not accumulate high numbers of users without any fault.
   * Response to any kind of interaction must take no longer than 3 seconds to appear on the   screen.
 
-**Security Requirements:**
+## Security Requirements:
   1. System will use secure database.
   2. Normal users can just read or write information but they can’t edit or modify existing
       information.
 
-**Error Handling:**
+## Error Handling:
      * OS must handle expected or non-expected errors in ways that prevent loss in information and long down time period.
 
-**Safety Requirements:**
+## Safety Requirements:
      * System use must not cause any harm to human users.
 
 
-                                                       # Appendices
+# Appendices
 
 
 
