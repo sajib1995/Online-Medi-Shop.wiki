@@ -1,8 +1,7 @@
 ## Date/Location: 13-july-2021, Google Meet
 
 Information Updates/Reminders
-------------------------------
-------------------------------
+ ================
 
 * The next 10-12 weeks, we are going to work on a project.
 * Everyone should be able to use git, github wiki’s, Trello, Slack.
