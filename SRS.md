@@ -16,7 +16,8 @@ S.M. Atiqur Rahman - 1831307042
 
 Radone Hossain - 1812912642 
 
-Md. Hasibul Hasan - 1722351642 
+Md. Hasibul Hasan - 1722351642  
+
 
 
 
@@ -25,6 +26,25 @@ _North South University_
 _Software Engineering (CSE-327)_
 
 _12 July 2021_
+
+
+
+# Revision History
+
+
+|Revision| Date| Author(s)| Description|
+|--------|---------------|------------|
+|1.0| 09.07.2021|Amin Bin Taher|
+|---|-----------|--------------|
+|2.0| 10.07.2021| Mohammad Sajibul Bari|
+|---|-----------|----------------------|
+|3.0| 11.07.2021| S.M. Atiqur Rahman|
+|---|-----------|-------------------|
+|4.0| 11.07.2021| Radone Hossain|
+|---|-----------|---------------|
+|5.0| 12.07.2021| Md. Hasibul Hasan|
+|---|-----------|------------------|
+
 
 
 ## Chapter 1
