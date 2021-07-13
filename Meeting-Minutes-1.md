@@ -19,10 +19,9 @@
 
 |Action| Allocated Team Member(s)|Deadline|
 |------|-------------------------|--------|
-|Documentation Tool| AR, R|10.07.2021|
-|------------------|------|----------|
-|Research Coding Standards| AB, SB,S|10.07.2021|
-|-------------------------|---------|----------|
+|Documentation Tool| AR, R|15.07.2021|
+|Research Coding Standards| AB, SB,S|15.07.2021|
+
 	
 
 
