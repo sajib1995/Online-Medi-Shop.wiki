@@ -82,6 +82,7 @@ In this application, there are four types of users. They are:
 •	Seller
 •	Admin
 •	Developer
+
 Buyer: Buyer has the full right to take any kind of decision. According to his decision admin and developer can update the system.
 Seller: The seller also has the full right to take any kind of decision as a buyer. According to his decision, admin and developer can update the system.
 Admin: Admin has full access to the system which means admin is able to manage any activity with regard to the system. The admin can change any information stored in the database system. He can add, delete, edit, and update any information. He is the highest privileged user who can access to the system.
