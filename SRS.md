@@ -1,24 +1,25 @@
 [SRS PDF](https://drive.google.com/drive/u/2/my-drive)
 
-**Software Requirements Specification**
-**For**
-**Online Medi-Shop**
+## Software Requirements Specification
+## For
+## Online Medi-Shop
 
 
 ## Prepared By
 
 Amin Bin Taher – 1722245642 
 
-Mohammad Sajibul Bari - 1520207642/
+Mohammad Sajibul Bari - 1520207642
+
 S.M. Atiqur Rahman - 1831307042 
+
 Radone Hossain - 1812912642 
+
 Md. Hasibul Hasan - 1722351642 
 
 
 _North South University_
 _Software Engineering (CSE-327)_
-
-
 _12 July 2021_
 
 
