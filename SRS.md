@@ -113,7 +113,7 @@ Any sick people will be using this application for their emergency situation. If
 * We have to finish the project within 2 months
 
 
-2.5 Assumptions
+### 2.5 Assumptions
 
 * Users can read and write English.
 * Users have devices that support internet service.
@@ -143,7 +143,7 @@ Any sick people will be using this application for their emergency situation. If
 
 **4. as a user**
 
-  **I can **buy medicine at our nearest medicine shop through online without any hesitation. At the same time I don’t have to maintain any queue for medicine. I can buy medicine at my own house to maintain safety.
+  **I can** buy medicine at our nearest medicine shop through online without any hesitation. At the same time I don’t have to maintain any queue for medicine. I can buy medicine at my own house to maintain safety.
 
 **5. as a user**
 
@@ -195,11 +195,11 @@ Any medicine shopkeeper can use this platform to sell this medicine without any 
 
 ## Error Handling:
 
-     * OS must handle expected or non-expected errors in ways that prevent loss in information and long down time period.
+ * OS must handle expected or non-expected errors in ways that prevent loss in information and long down time period.
 
 ## Safety Requirements:
 
-     * System use must not cause any harm to human users.
+*  System use must not cause any harm to human users.
 
 
 # Appendices
