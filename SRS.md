@@ -117,10 +117,10 @@ We are going to build a web based application that will provide very useful medi
 ### 2.1 User Classes and Characteristics
 This web based application helps people to buy medical equipment and medicine staying at home by ordering from this application. This application is user friendly so anyone can use this application for their needed.
 In this application, there are four types of users. They are:
-•	Buyer
-•	Seller
-•	Admin
-•	Developer
+* Buyer
+* Seller
+* Admin
+* Developer
 
  **Buyer**: Buyer has the full right to take any kind of decision. According to his decision admin and developer can update the system.
 
