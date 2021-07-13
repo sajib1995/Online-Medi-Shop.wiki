@@ -2,8 +2,7 @@
 
 # Software Requirements Specification
 #
-***
- For
+For
 ## Online Medi-Shop
 
 
