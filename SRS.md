@@ -130,27 +130,35 @@ Any sick people will be using this application for their emergency situation. If
 ### 3.1 Functional Requirements
 
 **1. as a user**
+
   **I want** to search a medicine shop at my nearest places. In this covid situation, we can’t get outside our home. So, in this emergency situation, whenever we need medicine we can search the nearest medicine shop. 
 
 **2. as a user**
+
   **I can** search the medicine at any time. Whenever we need to search our desirable medicine we can do that.  
 
 **3. as a user**
+
   **I can** see the medicine price. Because when we buy a medicine we need to know the actual price of medicine. 
 
 **4. as a user**
+
   **I can **buy medicine at our nearest medicine shop through online without any hesitation. At the same time I don’t have to maintain any queue for medicine. I can buy medicine at my own house to maintain safety.
 
 **5. as a user**
+
   **I can** purchase medicine and pay my bill through online. Or if we don’t feel safe to online, we can select Cash on Delivery and get my desired medicine. 
-**8. as a user**
+
+**6. as a user**
+
   **I want** to search similar medicine so that, I can get alternative medicine if prescribed one is not found.
+
 * User have to put the medicine generic name to search for similar medicine brands.
 * User can also search by medicine name.
 * User can view the medicine indication.
 * User can view the medicine price.
 
-**9. as a multi-vendor**
+**7. as a multi-vendor**
 
 Any medicine shopkeeper can use this platform to sell this medicine without any hesitation.
 * Vendor can see their medicine list that shown the website.
@@ -158,10 +166,12 @@ Any medicine shopkeeper can use this platform to sell this medicine without any 
 * Vendor can see their dashboard to maintain his sell. 
 * Vendor can create his own admin panel
 
-**10. as a user**
+**8. as a user**
+
   **I can** create my own profile for future purchasing. And I can also update my profile as I wish.
 
-**11. as a user**
+**9. as a user**
+
   **I can** see my order history.  
 
 
@@ -178,14 +188,17 @@ Any medicine shopkeeper can use this platform to sell this medicine without any 
   * Response to any kind of interaction must take no longer than 3 seconds to appear on the   screen.
 
 ## Security Requirements:
+
   1. System will use secure database.
   2. Normal users can just read or write information but they can’t edit or modify existing
       information.
 
 ## Error Handling:
+
      * OS must handle expected or non-expected errors in ways that prevent loss in information and long down time period.
 
 ## Safety Requirements:
+
      * System use must not cause any harm to human users.
 
 
@@ -199,7 +212,7 @@ Any medicine shopkeeper can use this platform to sell this medicine without any 
 # Glossary
 
 
-### SRS: A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
+SRS: A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
 
 
 [SLACK](https://app.slack.com/client/T027GTXR7LZ/C027GADGBM4)
