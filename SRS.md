@@ -60,9 +60,9 @@ Accommodation in one platform.
 ### 1.2	Intended Audience
 
 This Software Requirements document is intended for:
-• Developers
-• Project tester
-• End users
+* Developers
+* Project tester
+* End users
 
 
 ### 1.3	Intended Use
