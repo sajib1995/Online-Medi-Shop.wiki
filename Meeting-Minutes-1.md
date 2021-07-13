@@ -1,5 +1,5 @@
 
-**Date/Location**: 13-July-2021, Google Meet.
+## Date/Location: 13-July-2021, Google Meet.
 
 **Attendees:** Amin Bin Taher (AB), Mohammad Sajibul Bari (SB), S. M. Atiqur Rahman (AR), Md. Hasibul Hasan (H), Radone Hossain (R).
 
