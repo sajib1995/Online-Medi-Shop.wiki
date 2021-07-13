@@ -1,4 +1,4 @@
-## Date/Location: 13-july-2021, Discord
+## Date/Location: 13-july-2021, Google Meet
 
 Information Updates/Reminders
 =============================
