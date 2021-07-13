@@ -1,8 +1,6 @@
 [SRS PDF](https://drive.google.com/drive/u/2/my-drive)
 
-# Software Requirements Specification
-# For
-# Online Medi-Shop
+# Software Requirements Specification For  Online Medi-Shop
 
 
 
