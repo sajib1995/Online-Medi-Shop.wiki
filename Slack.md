@@ -1,1 +1,0 @@
-[SLACK](https://app.slack.com/client/T027GTXR7LZ/D026XG7MPCN)
