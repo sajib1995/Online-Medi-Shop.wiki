@@ -1,1 +1,0 @@
-[Trello](https://trello.com/b/rHNKEJl8/cse-327-project)
