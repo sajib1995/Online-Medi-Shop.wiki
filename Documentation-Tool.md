@@ -10,11 +10,14 @@ Follow the steps showed in the YouTube Video below to have an idea about how to 
 Link: [Using Sphinx](https://www.youtube.com/watch?v=PJ9nM7HoQ-Y)
 
 ## Commandline Code:
-![Sphinx](https://drive.google.com/file/d/1SV07fKPmzoEye0sdBaI1-el8QR46f6XA/view)
+![](https://github.com/sajib1995/Online-Medi-Shop/blob/Wiki-Photos/1.png)
+***
+![](https://github.com/sajib1995/Online-Medi-Shop/blob/Wiki-Photos/2.png)
+
 
 ## Source Code Documentation Example:
 
 ### Source Code:
-![](https://drive.google.com/file/d/1k_gsOre0qjtFyl8l9WntnDgWx-1M9IhN/view?usp=sharing)
+![](https://github.com/sajib1995/Online-Medi-Shop/blob/Wiki-Photos/Sphinx%20Code.png)
 ### HTML Documentation:
-![](https://drive.google.com/file/d/1V6xMyVExCnO4X8n9lykxmcObhPMNS6uA/view?usp=sharing)
+![](https://github.com/sajib1995/Online-Medi-Shop/blob/Wiki-Photos/Sphinx.png)
