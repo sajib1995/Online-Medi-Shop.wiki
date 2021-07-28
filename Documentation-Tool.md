@@ -10,8 +10,7 @@ Follow the steps showed in the YouTube Video below to have an idea about how to 
 Link: [Using Sphinx](https://www.youtube.com/watch?v=PJ9nM7HoQ-Y)
 
 ## Commandline Code:
-![](https://drive.google.com/file/d/1NSMmfFwW_rctAzrJ_HmkCGJtsfl596X2/view?usp=sharing)
-![](https://drive.google.com/file/d/1SV07fKPmzoEye0sdBaI1-el8QR46f6XA/view?usp=sharing)
+![Sphinx](https://drive.google.com/file/d/1SV07fKPmzoEye0sdBaI1-el8QR46f6XA/view)
 
 ## Source Code Documentation Example:
 
