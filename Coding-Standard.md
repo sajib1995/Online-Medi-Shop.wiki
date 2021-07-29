@@ -9,7 +9,7 @@ Variable name should in lower case. For multiple word variable the should in **�
 **Example:**
 
 price_of_laptop_in_market
-my_name
+my_id
 for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).
 Examples is_student = True
 
@@ -19,7 +19,7 @@ Constants are usually defined on a module level and written in all capital lette
 **Examples**
 
 MAX_OVERFLOW
-TOTAL
+PRICE
 
 ## Method Name:
 Method name should in lower case. For multiple word variable the should in **“lower_case_with_underscores”**.
@@ -38,7 +38,7 @@ Class names should normally use the **Pascal Casing** convention.
 ### Example:
 
 class MyClass:
-….x = 5
+….x = 10
 
 ### Exception Names:
 Because exceptions should be classes, the class naming convention applies here. However, you should use the suffix “Error” on your exception names (if the exception actually is an error).
@@ -48,6 +48,6 @@ Use 4 spaces per indentation level.
 
 **Example:**
 
-if (this_is_one_thing and
-….that_is_another_thing):
-….do_something()
+if (this_is_not_good and
+….that_is_very_bad):
+….change_things()
