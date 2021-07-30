@@ -9,16 +9,21 @@ Variable name should in lower case. For multiple word variable the should in **�
 **Example:**
 
 price_of_laptop_in_market
+
 my_id
+
 for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).
+
 Examples is_student = True
 
 ## Constants Name:
+
 Constants are usually defined on a module level and written in all capital letters with underscores separating words.
 
 **Examples**
 
 MAX_OVERFLOW
+
 PRICE
 
 ## Method Name:
@@ -27,7 +32,13 @@ Method name should in lower case. For multiple word variable the should in **“
 **Example:**
 
 def my_function():
-….print("Hello from a function")
+
+  pass
+
+x=2
+
+my_variable = 'two'
+
 
 ## Package and Module Names:
 Package or module name should in lower case and short. For multiple word variable the should in **“lower_case_with_underscores”**.
@@ -38,6 +49,7 @@ Class names should normally use the **Pascal Casing** convention.
 ### Example:
 
 class MyClass:
+
 ….x = 10
 
 ### Exception Names:
@@ -49,5 +61,7 @@ Use 4 spaces per indentation level.
 **Example:**
 
 if (this_is_not_good and
+
 ….that_is_very_bad):
+
 ….change_things()
