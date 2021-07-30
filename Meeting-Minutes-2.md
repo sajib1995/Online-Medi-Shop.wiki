@@ -15,7 +15,7 @@
 1. Complete Use case diagram.
 2. Complete Use case details.
 3. Complete UI draft for each function.
-4. Complete dataschema.
+4. Complete Data Schema.
 
 |Action| Allocated Team Member(s)|Deadline|
 |------|-------------------------|--------|
