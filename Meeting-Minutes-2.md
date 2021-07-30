@@ -1,5 +1,5 @@
-# Meeting Minutes
-**Date/Location**: 13-Aug-2020, Discord
+# Meeting Minutes 2
+**Date/Location**: 30-Aug-2021, Slack
 
 **Attendees**: Amin Bin Taher (AB), Mohammad Sajibul Bari (SB), S.M. Atiqur Rahman(AR), Radone Hossain (R) Md. Hasibul Hasan (H) 
 
