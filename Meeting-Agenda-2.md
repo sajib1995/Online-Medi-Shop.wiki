@@ -1,6 +1,6 @@
-# Meeting Agenda
+# Meeting Agenda 2
 
-Date/Location: 30-July-2021, Slack
+**Date/Location**: 30-July-2021, Slack
 
 # Information Updates/Reminders
 * The next 5 day's, we are going to work on a used case diagram, use case details, UI draft, and database schema.
