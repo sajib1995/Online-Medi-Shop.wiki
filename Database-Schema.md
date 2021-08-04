@@ -1,0 +1,1 @@
+![](https://github.com/sajib1995/Online-Medi-Shop/blob/Wiki-Photos/Database%20Schema.jpg)
