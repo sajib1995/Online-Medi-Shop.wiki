@@ -28,7 +28,7 @@
 
 ### Title: Login
 
-**Actor:** User'
+**Actor:** User
 
 **Scenario:**
 1. User has to put his/her ID name and password.
@@ -115,7 +115,8 @@ Exception : Redirect the unregistered users to the register page.
 
 ### Title: Search Equipment's.
 
-**Actor: **User
+**Actor:** User
+
 **Scenario:**
 
 1. User have to put the medical equipment name to search.
