@@ -1,7 +1,7 @@
 # Use Case Details
 
 
-### Title: Signup
+### Title: Sign-up
 
 **Actor:** User
 
