@@ -3,7 +3,7 @@
 
 ### Title: Sign-up
 
-**Actor:** User
+**Actor:** User, Medicine provider
 
 **Scenario:**
 
@@ -28,7 +28,7 @@
 
 ### Title: Login
 
-**Actor:** User
+**Actor:** User, Medicine provider
 
 **Scenario:**
 1. User has to put his/her ID name and password.
@@ -113,7 +113,7 @@ Exception : Redirect the unregistered users to the register page.
 2. Unsuccessful: Due to server problem user can’t order for medicine from home. User can see an error message and system are asking for try again.
 3. Exception : Stay in the same page if possible.
 
-### Title: Search Equipment's.
+### Title: Search Medical Equipment's.
 
 **Actor:** User
 
@@ -196,7 +196,7 @@ Exception : Redirect the unregistered users to the register page.
 3. Exception: Stay in the same page if possible.
 
 
-### Read and Write Blog:
+### Write and Read Blog:
 
 **Actor:** User
 
