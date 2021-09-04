@@ -141,3 +141,113 @@ Exception : Redirect the unregistered users to the register page.
 3. Exception : Stay in the same page if possible.
 
 ### Title: Billing System.
+
+**Actor:** User
+
+**Scenario:**
+
+1. User has to select desired medicine & then go to the billing process for pay the bill.
+2. User has to select the payment method.
+3. User has been able to pay the bill after the home delivery.
+
+**Exception:**
+
+1. Handling too many users requests at the same time can slow down server.
+
+**Precondition:**
+
+1. Users have devices that support internet service.
+2. Users have internet connection.
+3. Users are familiar with web browsing and can interact with website.
+4. User need to give the right information about his bank details or Bkash/nogod/Rocket number.
+
+**Postcondition:**
+
+1. Successful: User can successfully payment their bill.
+2. Unsuccessful: Due to server problem and database error user can’t pay the bill. User can see an error message and system are asking for try again.
+3. Exception : Stay in the same page if possible.
+
+### Get Emergency Service:
+
+**Actor:** User
+
+**Scenario:**
+
+1. User has put his/her name, age, blood group, contact number and house address to request an emergency service.
+2. User will be able to see if emergency service is available or not.
+3. User can view emergency service details.
+
+**Exception:**
+
+1. Handling too many users requests at the same time can slow down server.
+
+**Precondition:**
+
+1. Users have a device with internet connectivity.
+2. Users are familiar with web browsing.
+3. Users are registered.
+4. Users are logged in.
+5. Users have the service providers contact number.
+
+**Postcondition:**
+
+1. Successful: Users can get the emergency services.
+2. Unsuccessful: Due to network error, users can’t contact the service providers.
+3. Exception: Stay in the same page if possible.
+
+
+### Read and Write Blog:
+
+**Actor:** User
+
+**Scenario:**
+
+1. Users have two options: they can share their story or can read others.
+2. Users have to put their information in the blank box.
+3. Anyone can comment on their story.
+
+**Exception:**
+
+1. Loading too many user stories can cause server traffic.
+2. Handling too many users requests at the same time can slow down server.
+
+**Precondition:**
+
+1. Users have a device with internet connectivity.
+2. Users are familiar with web browsing.
+3. Users are registered.
+4. Users are logged in.
+
+**Postcondition:**
+
+1. Successful: Users can create or read the blogs.
+2. Unsuccessful: Due to server error or heavy traffic, users can’t open the blogs and unable to create new blogs.
+3. Exception: Stay in the same page if possible.
+
+### Admin Panel
+
+**Actor:** User, medicine provider
+
+**Scenario:**
+
+1. User should be able to see his own dashboard.
+2. User will maintain his customer response.
+3. User can collect their customer data. 
+4. User should maintain his accounts of income and expenditure.
+
+**Exception:**
+
+1. Handling frequent data requests can slow down server.
+
+**Precondition:**
+
+1. Users have a device with internet connectivity.
+2. Users are familiar with web browsing.
+3. Users are registered.
+4. Users are logged in.
+
+**Postcondition:**
+
+1. Successful: Users can successfully create the admin panel.
+2. Unsuccessful: Due to server error, users can’t open the panel.
+3. Exception: Stay in the same page if possible.
