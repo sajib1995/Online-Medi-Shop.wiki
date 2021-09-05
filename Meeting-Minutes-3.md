@@ -18,9 +18,9 @@ End Time: 11.00pm
 |Coding for "Models" function.| SB |01.09.2021|
 |Coding for "Add Cart" function.| AR |01.09.2021|
 |Coding for "Category" function.| AR|01.09.2021|
-|Coding for "Check Medicine and Medical Equipment" function.| H|01.09.2021|
+|Coding for "Payment Method" function.| H|01.09.2021|
 |Coding for "My Order" function.| H |01.09.2021|
-|Coding for "Pagination" function.| AB|01.09.2021|
+|Coding for "Resest Password" function.| AB|01.09.2021|
 |Coding for "Order Medicine" function.| AB |01.09.2021|
 |Coding for "Admin" function.| R|01.09.2021|
 |Coding for "Profile" function.| R |01.09.2021|
