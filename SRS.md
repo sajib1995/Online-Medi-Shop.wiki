@@ -86,6 +86,8 @@ At last users, they can use this application and give their valuable feedback to
 
 This project is being undertaken in order for customers to receive decent service from this place at an affordable cost. Our project's major goal is to please our consumers while also reducing Covid-19 infection.
 
+Benefits of this web application:
+
   1. Due to the difficulty for them to go to a local medical shop, online pharmacies provide a   convenient way to buy medicine for the elderly, physically disabled, and working professionals.
   2. It helps to save time by eliminating the need to travel to your local pharmacy and wait in line for medication.
   3. Because the medicine in an online pharmacy originates directly from the company, there is no need for a third party, the cost of medicine obtained from an E-pharmacy is less than that of a local medical shop.
@@ -93,9 +95,17 @@ This project is being undertaken in order for customers to receive decent servic
   5. User can get the medicine at any time in anywhere.
   6. The user will be safe from covid19 infection
   7. For online payment users security will be maintained.
-  8. The product quality will be best
+  8. The product quality will be best.
 
+Objective of our web application is to:
 
+1. Give online medicine service during covid situation.
+2. Give online medical equipment during covid situation.
+
+Goals:
+
+1. Our goal is to ensure that, no-one would risk his/her life during this situation.
+2. we are providing online service so that user can take instant medicine & equipment without hesitation.
 
 
 ### 1.5	: Risk Definition
@@ -172,30 +182,49 @@ Any sick people will be using this application for their emergency situation. If
 
   **I want** to search a medicine shop at my nearest places. In this covid situation, we can’t get outside our home. So, in this emergency situation, whenever we need medicine we can search the nearest medicine shop. 
 
+   Confirmation
+* User has to answer some questions regarding Covid-19 medicine.
+* he/she can order online medicine at home .
+
 **2. as a user**
 
   **I can** search the medicine at any time. Whenever we need to search our desirable medicine we can do that.  
+
+Confirmation
+* User has to search medicine at any time.
+* User should be able to search medicine generic name. 
+
 
 **3. as a user**
 
   **I can** see the medicine price. Because when we buy a medicine we need to know the actual price of medicine. 
 
+
+Confirmation
+* User should be able to check medicine price.
+ 
+
 **4. as a user**
 
   **I can** buy medicine at our nearest medicine shop through online without any hesitation. At the same time I don’t have to maintain any queue for medicine. I can buy medicine at my own house to maintain safety.
+
+Confirmation
+* User can see the nearest medicine shop.
 
 **5. as a user**
 
   **I can** purchase medicine and pay my bill through online. Or if we don’t feel safe to online, we can select Cash on Delivery and get my desired medicine. 
 
+Confirmation
+* User should be able to get the payment procedure through online.
+* User also able to pay the bill with cash on delivery. 
+
 **6. as a user**
 
   **I want** to search similar medicine so that, I can get alternative medicine if prescribed one is not found.
 
-* User have to put the medicine generic name to search for similar medicine brands.
-* User can also search by medicine name.
-* User can view the medicine indication.
-* User can view the medicine price.
+Confirmation
+* User should be able to check similar medicine of other company if the same medicine will  not found which is prescribed.
 
 **7. as a multi-vendor**
 
@@ -205,14 +234,30 @@ Any medicine shopkeeper can use this platform to sell this medicine without any 
 * Vendor can see their dashboard to maintain his sell. 
 * Vendor can create his own admin panel
 
+Confirmation
+
+* User have to put the medicine generic name to search for similar medicine brands.
+* User can also search by medicine name.
+* User can view the medicine indication.
+* User can view the medicine price.
+
 **8. as a user**
 
   **I can** create my own profile for future purchasing. And I can also update my profile as I wish.
 
-**9. as a user**
+Confirmation
+
+* User can control his/her profile as their wish.
+
+
+**9. as a vendor**
 
   **I can** see my order history.  
 
+Confirmation
+* Vendor can control their profile.
+* Vendor can see his income and calculate.
+* Vendor can check his expenditure. 
 
 
 
